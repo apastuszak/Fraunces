@@ -157,7 +157,7 @@
     </source>
   </sources>
   <instances>
-    <instance name="Fraunces-Thin" familyname="Fraunces" stylename="Thin" filename="instances/Fraunces-Thin.ufo" postscriptfontname="Fraunces-9ptThin" stylemapfamilyname="Fraunces Thin" stylemapstylename="regular">
+    <instance name="FrauncesStraight-Thin" familyname="Fraunces Straight" stylename="Thin" filename="instances/FrauncesStraight-Thin.ufo" postscriptfontname="FrauncesStraight-9ptThin" stylemapfamilyname="Fraunces Straight Thin" stylemapstylename="regular">
       <location>
         <dimension name="Optical Size" xvalue="9"/>
         <dimension name="Weight" xvalue="100"/>
@@ -167,7 +167,7 @@
       <kerning/>
       <info/>
     </instance>
-    <instance name="Fraunces-Light" familyname="Fraunces" stylename="Light" filename="instances/Fraunces-Light.ufo" postscriptfontname="Fraunces-9ptLight" stylemapfamilyname="Fraunces Light" stylemapstylename="regular">
+    <instance name="FrauncesStraight-Light" familyname="Fraunces Straight" stylename="Light" filename="instances/FrauncesStraight-Light.ufo" postscriptfontname="FrauncesStraight-9ptLight" stylemapfamilyname="Fraunces Straight Light" stylemapstylename="regular">
       <location>
         <dimension name="Optical Size" xvalue="9"/>
         <dimension name="Weight" xvalue="260"/>
@@ -177,7 +177,7 @@
       <kerning/>
       <info/>
     </instance>
-    <instance name="Fraunces-Regular" familyname="Fraunces" stylename="Regular" filename="instances/Fraunces-Regular.ufo" postscriptfontname="Fraunces-9ptRegular" stylemapfamilyname="Fraunces" stylemapstylename="regular">
+    <instance name="FrauncesStraight-Regular" familyname="Fraunces Straight" stylename="Regular" filename="instances/FrauncesStraight-Regular.ufo" postscriptfontname="FrauncesStraight-9ptRegular" stylemapfamilyname="Fraunces Straight" stylemapstylename="regular">
       <location>
         <dimension name="Optical Size" xvalue="9"/>
         <dimension name="Weight" xvalue="420"/>
@@ -187,7 +187,7 @@
       <kerning/>
       <info/>
     </instance>
-    <instance name="Fraunces-SemiBold" familyname="Fraunces" stylename="SemiBold" filename="instances/Fraunces-SemiBold.ufo" postscriptfontname="Fraunces-9ptSemiBold" stylemapfamilyname="Fraunces SemiBold" stylemapstylename="regular">
+    <instance name="FrauncesStraight-SemiBold" familyname="Fraunces Straight" stylename="SemiBold" filename="instances/FrauncesStraight-SemiBold.ufo" postscriptfontname="FrauncesStraight-9ptSemiBold" stylemapfamilyname="Fraunces Straight SemiBold" stylemapstylename="regular">
       <location>
         <dimension name="Optical Size" xvalue="9"/>
         <dimension name="Weight" xvalue="580"/>
@@ -197,7 +197,7 @@
       <kerning/>
       <info/>
     </instance>
-    <instance name="Fraunces-Bold" familyname="Fraunces" stylename="Bold" filename="instances/Fraunces-Bold.ufo" postscriptfontname="Fraunces-9ptBold" stylemapfamilyname="Fraunces" stylemapstylename="bold">
+    <instance name="FrauncesStraight-Bold" familyname="Fraunces Straight" stylename="Bold" filename="instances/FrauncesStraight-Bold.ufo" postscriptfontname="FrauncesStraight-9ptBold" stylemapfamilyname="Fraunces Straight" stylemapstylename="bold">
       <location>
         <dimension name="Optical Size" xvalue="9"/>
         <dimension name="Weight" xvalue="740"/>
@@ -207,7 +207,7 @@
       <kerning/>
       <info/>
     </instance>
-    <instance name="Fraunces-Black" familyname="Fraunces" stylename="Black" filename="instances/Fraunces-Black.ufo" postscriptfontname="Fraunces-9ptBlack" stylemapfamilyname="Fraunces Black" stylemapstylename="regular">
+    <instance name="FrauncesStraight-Black" familyname="Fraunces Straight" stylename="Black" filename="instances/FrauncesStraight-Black.ufo" postscriptfontname="FrauncesStraight-9ptBlack" stylemapfamilyname="Fraunces Straight Black" stylemapstylename="regular">
       <location>
         <dimension name="Optical Size" xvalue="9"/>
         <dimension name="Weight" xvalue="900"/>

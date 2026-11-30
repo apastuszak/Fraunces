@@ -11,7 +11,7 @@
     <key>descender</key>
     <integer>-490</integer>
     <key>familyName</key>
-    <string>Fraunces</string>
+    <string>Fraunces Straight</string>
     <key>guidelines</key>
     <array>
       <dict>
@@ -162,7 +162,7 @@
     <key>postscriptFamilyOtherBlues</key>
     <array/>
     <key>postscriptFontName</key>
-    <string>Fraunces-9ptBlack</string>
+    <string>FrauncesStraight-9ptBlack</string>
     <key>postscriptOtherBlues</key>
     <array/>
     <key>postscriptStemSnapH</key>

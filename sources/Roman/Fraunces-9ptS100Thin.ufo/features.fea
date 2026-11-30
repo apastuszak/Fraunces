@@ -92,5 +92,5 @@ feature aalt {
 } aalt;
 
 table name {
-   nameid 25 "FrauncesRoman";
+   nameid 25 "FrauncesStraightRoman";
 } name;

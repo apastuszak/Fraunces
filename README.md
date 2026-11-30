@@ -1,3 +1,21 @@
+# Fraunces Straight
+
+Fraunces Straight is a modified version of [Fraunces](https://github.com/undercasetype/Fraunces) by Undercase Type (Phaedra Charles and Flavia Zimbardi), released under the SIL Open Font License 1.1.
+
+What differs from Fraunces:
+
+- The lowercase **f** and **j** and the uppercase **J** have straight stems. In Fraunces these stems bend in an S-curve; here the hook or ball hangs from a straight stem (vertical in the Roman, following the slant in the Italic).
+- The **fi** and **ffi** ligatures use a dotless i, so the f's ball takes the place of the dot.
+- Kerning around f, j and J has been reworked for the new shapes, and kerning is now built from each master's `kerning.plist` so every static font gets kerning interpolated for its own weight and optical size.
+
+These modifications (outline changes, kerning, build fixes and renaming) were made with [Claude Code](https://claude.com/claude-code).
+
+Build with `make build` (gftools builder). Fonts are written to `fonts/`.
+
+The rest of this README is the original Fraunces documentation.
+
+---
+
 # Fraunces Font Project
 
 ![alt text](documentation/img/HonkForWonkyFonts_revised.jpg "Honk For Wonky Fonts")
