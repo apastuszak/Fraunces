@@ -7,7 +7,7 @@
   <outline>
     <component base="f"/>
     <component base="f" xOffset="416"/>
-    <component base="i" xOffset="832"/>
+    <component base="dotlessi" xOffset="832"/>
   </outline>
   <lib>
     <dict>

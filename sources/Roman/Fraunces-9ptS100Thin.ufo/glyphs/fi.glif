@@ -5,7 +5,7 @@
   <anchor x="620" y="0" name="caret_1"/>
   <outline>
     <component base="f"/>
-    <component base="i" xOffset="620"/>
+    <component base="dotlessi" xOffset="620"/>
   </outline>
   <lib>
     <dict>

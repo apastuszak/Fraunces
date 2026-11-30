@@ -1,11 +1,11 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="fi" format="2">
-  <advance width="1618"/>
+  <advance width="1612"/>
   <unicode hex="FB01"/>
   <anchor x="914" y="0" name="caret_1"/>
   <outline>
     <component base="f"/>
-    <component base="i" xOffset="914"/>
+    <component base="dotlessi" xOffset="914"/>
   </outline>
   <lib>
     <dict>

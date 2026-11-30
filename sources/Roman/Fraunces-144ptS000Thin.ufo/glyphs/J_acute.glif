@@ -1,9 +1,9 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="Jacute" format="2">
-  <advance width="598"/>
+  <advance width="691"/>
   <outline>
     <component base="J"/>
-    <component base="acute.cap" xOffset="270" yOffset="480"/>
+    <component base="acute.cap" xOffset="363" yOffset="480"/>
   </outline>
   <lib>
     <dict>
